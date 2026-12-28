@@ -1,4 +1,5 @@
 # Silent Hill 3 Multiplayer Mod
+![Banner](media/sh3mod.png)
 
 2-player online co-op mod for Silent Hill 3 on PC. Play through the whole story together with a friend — synced puzzles, all 5 bosses, 3D item drops, manual revive, native costumes, and a bilingual launcher (English / Spanish).
 

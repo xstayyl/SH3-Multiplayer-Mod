@@ -1,0 +1,115 @@
+SH3 CO-OP MOD (v9) — Instalación y Controles / Installation & Controls
+======================================================================
+[ESPAÑOL (LATAM) arriba / ENGLISH below]
+
+
+======================================================================
+ESPAÑOL (LATAM)
+======================================================================
+
+1. INSTALACIÓN (3 PASOS)
+------------------------
+1) Asegúrate de tener Silent Hill 3 PC y "dinput8.dll" (Ultimate ASI Loader
+   x86) en la misma carpeta que sh3.exe.
+2) Copia el contenido de este .zip dentro de la carpeta del juego:
+     scripts\SH3Coop.asi   -> carpeta "scripts"
+     SH3CoopLauncher.exe   -> junto a sh3.exe
+     SH3Coop.ini           -> junto a sh3.exe
+   (Si tenías una versión anterior de SH3Coop*.asi en "scripts", bórrala.)
+3) Abre SH3CoopLauncher.exe, elige idioma ES/EN arriba a la derecha y revisa la
+   pestaña "Diagnóstico" para comprobar que todo salga en [OK].
+
+
+2. CÓMO JUGAR EN LÍNEA
+----------------------
+Host (Jugador 1):
+  1) Pestaña "Host": escribe tu nombre, elige tu red (detecta Radmin VPN,
+     ZeroTier, Tailscale o LAN), dificultad, traje (con vista 3D 360°) y si
+     quieren "Nueva Partida" o continuar uno de tus guardados.
+  2) Pulsa "Copiar" para enviarle el código SH3C-... a tu amigo y haz clic en
+     "Abrir sala".
+  3) Cuando tu amigo entre y pulse "Estoy listo", haz clic en "Iniciar juntos".
+
+Cliente (Jugador 2):
+  1) Pestaña "Unirse": haz clic en "Pegar" para ingresar el código del Host,
+     escribe tu nombre y elige tu traje.
+  2) Haz clic en "Entrar a la sala" y luego en "Estoy listo".
+  3) Cuando el Host inicie, el juego se abrirá solo en ambas PCs:
+     - En Nueva Partida: elijan New Game.
+     - Si el Host eligió un guardado: se copia automáticamente a tu Slot 40
+       (data.039) sin tocar tus partidas. Carga el Slot 40 en Load Game.
+
+
+3. CONTROLES CO-OP
+------------------
+  Inventario -> "Soltar"  Elige munición o curación en el inventario y pulsa
+                          "Soltar" ("Drop" en inglés) junto a Usar / Examinar
+                          para dejar el objeto 3D en el suelo.
+  J                       Recoger objeto del suelo / Mantener junto al
+                          compañero caído para revivirlo (2.5 s).
+  ESC / Start             Votar para saltar cinemáticas juntos (1/2 -> 2/2).
+  Ctrl+Shift+Inicio       Mostrar u ocultar el panel de sesión.
+  Ctrl+Shift+F12          Desconectar manualmente.
+
+Notas:
+- Si tu compañero cae durante un jefe y derrotas al jefe antes de levantarlo,
+  al salir de la cinemática volverá vivo a tu lado automáticamente.
+- También puedes revivir a un compañero caído guardando en cualquier punto de
+  guardado (Save Point). Si ambos caen a la vez, sale Game Over normal.
+- Puertos por defecto: TCP 27830 y UDP 27831.
+
+
+======================================================================
+ENGLISH
+======================================================================
+
+1. INSTALLATION (3 STEPS)
+-------------------------
+1) Make sure you have Silent Hill 3 PC and "dinput8.dll" (Ultimate ASI Loader
+   x86/Win32) in the same folder as sh3.exe.
+2) Extract this .zip into your Silent Hill 3 game folder:
+     scripts\SH3Coop.asi   -> inside the "scripts" folder
+     SH3CoopLauncher.exe   -> next to sh3.exe
+     SH3Coop.ini           -> next to sh3.exe
+   (If you had an older SH3Coop*.asi in "scripts", delete it first.)
+3) Launch SH3CoopLauncher.exe, switch to EN in the top-right corner, and check
+   the "Diagnostics" tab to make sure everything shows [OK].
+
+
+2. HOW TO PLAY ONLINE
+---------------------
+Host (Player 1):
+  1) Open the "Host" tab: enter your name, pick your network adapter (auto-
+     detects Radmin VPN, ZeroTier, Tailscale, or LAN), difficulty, costume
+     (with 360° 3D preview), and either "New Game" or one of your saves.
+  2) Click "Copy" to send the SH3C-... invite code to your friend, then click
+     "Open lobby".
+  3) Once your friend joins and clicks "Ready up", click "Start together".
+
+Client (Player 2):
+  1) Open the "Join" tab: click "Paste" to fill in the Host's invite code,
+     enter your name, and pick your costume.
+  2) Click "Join lobby", then click "Ready up".
+  3) When the Host starts, SH3 launches automatically on both PCs:
+     - New Game: both players select New Game.
+     - Host Save: automatically synced to your Slot 40 (data.039) without
+       touching your personal saves. Select Load Game -> Slot 40.
+
+
+3. CO-OP CONTROLS
+-----------------
+  Inventory -> "Drop"     Pick any ammo or healing item in SH3's inventory and
+                          choose "Drop" next to Use / Examine to place the 3D
+                          item on the floor for your partner.
+  J                       Pick up a dropped item / Hold near your downed
+                          partner to revive them (2.5 s).
+  ESC / Start             Vote to skip cutscenes together (1/2 -> 2/2).
+  Ctrl+Shift+Home         Toggle the session status panel.
+  Ctrl+Shift+F12          Disconnect manually.
+
+Notes:
+- If your partner goes down during a boss fight and you defeat the boss before
+  reviving them, they automatically revive next to you after the cutscene.
+- Saving at any Save Point also revives a downed partner. If both players go
+  down at the same time, standard Game Over occurs.
+- Default ports: TCP 27830 and UDP 27831.

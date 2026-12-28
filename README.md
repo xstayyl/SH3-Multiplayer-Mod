@@ -9,13 +9,10 @@
 
 Grab the latest **`SH3 Multiplayer Mod.zip`** from the **[Releases](../../releases)** page.
 
-- **SHA-256:** `E071815F618E2DF1C9993A6557AF7AC077238B577BF00E082B501CDBF8AA8170`
-
 ## Screenshots
 
-<!-- Drop your images into the media/ folder and update the filenames below -->
-<!-- ![Banner](media/banner.png) -->
-<!-- ![Gameplay 1](media/screen1.jpg) ![Gameplay 2](media/screen2.jpg) -->
+![Gameplay 1](media/foto1.png) ![Gameplay 2](media/foto2.png)
+![Gameplay 3](media/foto3.png)
 
 ## Requirements
 
